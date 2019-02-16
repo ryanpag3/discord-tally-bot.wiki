@@ -1,3 +1,15 @@
+## Permissions
+On installation, Tally Bot will allow any user to run any command. Admins can set permissions for commands to allow only users with a certain role to run them.
+
+`!tb -role [Role]` - Set all permissions to a specific role. Server administrators can **always** run this.
+
+`!tb [command] -role [Role]` - Set a specific command's role. Server administrators can **always** run this.
+
+`!tb permissions` - Display all current permissions.
+
+`!tb -role -role [Role]` - To allow users to grant permission access (global and per command)
+
+## Tallies
 ### Basic
 
 `!tb` - This is the prefix. All commands should lead with this followed by a space. For example: `!tb show`
@@ -49,3 +61,37 @@
 `!tb set [name] [amount]` - set a tally to a specified amount
 
 **note:** I have on my wishlist to write a permissions feature. These most likely will be admin-only once that is complete.
+
+## Announcements
+All announcement schedules are run in `America/Los_Angeles` timezone. I have plans to do channel specific timezones but it is low priority. Please schedule accordingly!
+
+### General
+`!tb announcements` - List all announcement created in this channel.
+
+### Manage
+`!tb announce [name] [description]` - Create a announcement with a required name and optional description. This can also be used to update the description of an existing announcement.
+
+`!tb announce [name] -t [tally name] [tally goal]` - Set a specified tally amount in which to run the announcement.
+
+`!tb announce [name] -d [date]` - Set a specified date for when to run the announcement. [See here for help](https://www.w3schools.com/js/js_date_formats.asp)
+
+`!tb announce [name] -d [cron]` - Set a valid cron expression to run the announcement. [See here for help](https://crontab.guru/)
+
+`!tb announce [name] -kill` - Stop an announcement from running.
+
+`!tb announce [name] -activate` - Start an announcement. 
+
+## Timers
+### General
+`!tb timers` - List all timers created in this channel.
+
+### Manage
+`!tb timer [name] [description]` - Create a timer with a required name and optional description.
+
+`!tb timer rm [name]` - Remove a timer
+
+`!tb start [name]` - Start the timer.
+
+`!tb stop [name]` - Stop the timer.
+
+`!tb reset [name]` - Reset the timer to zero.
