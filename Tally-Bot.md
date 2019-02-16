@@ -5,10 +5,7 @@ Tally Bot let's you count stuff and make announcements. Set your permissions by 
 ## [[Commands|Commands]]
 
 [[Permissions|Commands#Permissions]]
-
 [[Tallies|Commands#Tallies]]
-
 [[Admin|Commands#Admin]]
-
 [[Announcements|Commands#Announcements]]
 
