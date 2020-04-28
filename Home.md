@@ -1,1 +1,1 @@
-Welcome to the discord-tally-bot wiki!
+This wiki is currently in development. Please refer to the README.md document at the root of the project for documentation.
