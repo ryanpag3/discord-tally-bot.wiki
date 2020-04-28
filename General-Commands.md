@@ -2,8 +2,8 @@
 Testing
 
 ## Invite Bot
-!(image)[https://imgur.com/bJ4SFNT]
+!(image)[help.gif]
 
 ## Feature Request
 
-## Bug Report
+## Bug Report 
