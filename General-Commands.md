@@ -2,7 +2,7 @@
 Testing
 
 ## Invite Bot
-![image](help.gif)
+![image](gifs/help.gif)
 
 ## Feature Request
 
