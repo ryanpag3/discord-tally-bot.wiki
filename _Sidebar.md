@@ -1,1 +1,3 @@
-* [Tallies](tallies)
+* [Home](home)
+* *[Tallies](tallies)
+* *
