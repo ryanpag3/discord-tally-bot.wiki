@@ -1,3 +1,5 @@
-* [Home](home)
-* *[Tallies](tallies)
-* *
+- [Home](home)
+  - [General Commands](generalcommands)
+  - [Tallies](tallies)
+  - [Announcements](announcements)
+  - [Timers](timers)
