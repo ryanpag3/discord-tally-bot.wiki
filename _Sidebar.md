@@ -1,1 +1,1 @@
-* [Tallies](#tallies)
+* [Tallies](tallies.md)
